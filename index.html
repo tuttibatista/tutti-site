@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="abrindo">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tutti Batista</title>
+<meta name="description" content="Portfólio de Tutti Batista: radialista, viajante, torcedor e influenciador. Rádio, TV, coberturas internacionais de futebol e campanhas.">
+<link rel="icon" href="img/selo.webp">
+<link rel="canonical" href="https://tuttibatista.com/">
+<meta name="theme-color" content="#0a1d14">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:url" content="https://tuttibatista.com/">
+<meta property="og:title" content="Tutti Batista"><meta property="og:description" content="Radialista, viajante, torcedor e influenciador apaixonado pela comunicação e por esportes.">
+<meta property="og:image" content="https://tuttibatista.com/img/compartilhar.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>@font-face{font-family:"Hanken Grotesk";src:url(f/hg400.woff2) format("woff2");font-weight:400;font-display:swap}@font-face{font-family:"Hanken Grotesk";src:url(f/hg500.woff2) format("woff2");font-weight:500;font-display:swap}@font-face{font-family:"Hanken Grotesk";src:url(f/hg600.woff2) format("woff2");font-weight:600;font-display:swap}</style>
+<style>
+:root{color-scheme:dark;--fundo:#0a1d14;--alto:#0f281c;--tx:#f4efe3;--sub:#aeb8aa;--fio:rgba(212,184,112,.24);--ac:#d1b26a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--fundo);color:var(--tx);font:17px/1.6 "Hanken Grotesk","Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,figure{margin:0;padding:0}ul{list-style:none}
+h1,h2{font-weight:500;letter-spacing:-.035em;line-height:1.04;text-wrap:balance}
+h1{font-size:clamp(42px,6.2vw,84px)}h2{font-size:clamp(34px,4.4vw,58px)}
+h3{font-size:20px;font-weight:500;letter-spacing:-.01em;line-height:1.3}
+p{max-width:54ch;color:var(--sub);text-wrap:pretty}
+a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid var(--ac);outline-offset:4px}
+.in{max-width:1240px;margin:auto;padding-inline:max(5vw,20px)}
+.band{padding-block:clamp(72px,10vw,144px)}
+.bt{display:inline-flex;align-items:center;min-height:50px;padding:10px 26px;border-radius:99px;font-weight:600;text-decoration:none;background:var(--tx);color:var(--fundo);transition:background .2s}.bt:hover{background:var(--ac)}
+.lk{display:inline-flex;align-items:center;min-height:50px;font-weight:500}.lk:hover{color:var(--ac)}
+.acoes{display:flex;flex-wrap:wrap;gap:8px 28px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+/* Abertura: o logo se desenha, a bola do microfone cresce e abre a página */
+@property --r{syntax:"<length>";inherits:false;initial-value:0px}
+.intro{--L:min(62vw,440px);--x:calc(50% + var(--L)*.4525);--y:calc(50% - var(--L)*.1483);position:fixed;inset:0;z-index:99;display:grid;place-items:center;background:#00663a;cursor:pointer;
+-webkit-mask:radial-gradient(circle at var(--x) var(--y),transparent var(--r),#000 calc(var(--r) + 1px));mask:radial-gradient(circle at var(--x) var(--y),transparent var(--r),#000 calc(var(--r) + 1px));
+animation:abre 1.15s cubic-bezier(.7,0,.2,1) 1.75s forwards,some 0s 2.95s forwards}
+.intro img{width:var(--L);animation:desenha 1.15s cubic-bezier(.6,0,.2,1) .15s both}
+.intro i{position:absolute;left:var(--x);top:var(--y);width:calc(var(--L)*.095);aspect-ratio:1;border-radius:50%;background:#00ff93;translate:-50% -50%;scale:0;animation:bola .55s cubic-bezier(.3,1.6,.5,1) 1.15s forwards}
+@keyframes desenha{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes bola{to{scale:1.25}}
+@keyframes abre{from{--r:0px}to{--r:150vmax}}
+@keyframes some{to{visibility:hidden}}
+.pular .intro{display:none}
+.abrindo:not(.pular) .abre picture img{animation:chega 1.9s cubic-bezier(.2,.7,.2,1) 1.75s both}
+.abrindo:not(.pular) .abre h1 span{animation:sobe 1s cubic-bezier(.2,.8,.2,1) 2.25s both}
+.abrindo:not(.pular) .abre .pe{animation:surge .8s ease-out 2.7s both}
+@keyframes chega{from{scale:1.14}to{scale:1}}@keyframes sobe{from{translate:0 105%}to{translate:0 0}}@keyframes surge{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.intro{display:none}}
+</style>
+<div class="intro" aria-hidden="true"><img src="img/logo.png" width="1200" height="470" alt=""><i></i></div>
+<script>
+{const d=document.documentElement,i=document.querySelector('.intro'),fim=()=>d.classList.add('pular');
+if(location.hash)fim();i.addEventListener('click',fim);setTimeout(()=>d.classList.remove('abrindo'),4200);setTimeout(()=>i.remove(),3200)}
+</script>
+
+<style>
+.topo{position:absolute;inset:0 0 auto;z-index:9}
+.topo .in{display:flex;align-items:center;gap:32px;height:88px}
+.topo img{height:34px;width:auto}
+.topo nav{display:flex;gap:32px;margin-left:auto;font-size:16px}
+.topo nav a{text-decoration:none;color:#d5dad7;padding:12px 0}.topo nav a:hover{color:var(--tx)}
+.topo nav a:last-child{color:var(--tx)}
+@media(max-width:1180px){.topo nav a:not(:last-child){display:none}}
+.abre{position:relative;isolation:isolate;overflow:hidden;background:#0f281c}
+.abre picture{position:absolute;inset:0;z-index:-2}
+.abre picture img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.abre::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(8,22,15,.5),transparent 20%,transparent 42%,rgba(8,22,15,.62) 78%,var(--fundo))}
+.abre .in{display:flex;flex-direction:column;justify-content:flex-end;min-height:max(600px,min(780px,92vh),min(100vh,62vw));padding-bottom:clamp(28px,3.4vw,48px)}
+.abre h1{font-size:min(15.2vw,212px);font-weight:600;letter-spacing:-.055em;line-height:1;margin-left:-.05em;white-space:nowrap;overflow:hidden;padding-bottom:.06em}
+.abre h1 span{display:inline-block}
+.abre .pe{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 40px;margin-top:clamp(14px,2vw,28px)}
+.abre .pe p{font-size:20px;line-height:1.45;color:#e4e8e5;max-width:660px}.abre .pe b{display:block;color:#fff;font-weight:600;text-transform:uppercase;font-size:clamp(18px,1.7vw,22px)}
+@media(max-width:640px){.abre .in{min-height:min(860px,100vh)}.abre h1{font-size:25vw;line-height:.88;white-space:normal}.abre h1 span{display:block}}
+</style>
+<header class="topo"><div class="in">
+<a href="#topo" aria-label="Tutti Batista, início"><img src="img/logo.png" width="1200" height="470" alt="Tutti Batista"></a>
+<nav aria-label="Seções"><a href="#quem">Quem é</a><a href="#reporter">Repórter</a><a href="#idiomas">Idiomas</a><a href="#coberturas">Coberturas</a><a href="#influenciador">Influenciador</a><a href="#premios">Prêmios</a><a href="#projetos">Projetos</a><a href="#publico">Público</a><a href="#contato">Contato</a></nav>
+</div></header>
+<main>
+<section class="abre" id="topo"><picture><source media="(max-width:640px)" srcset="img/capa-m.jpg"><img src="img/capa.jpg" width="2300" height="1472" alt="Tutti Batista com a camisa amarela do Brasil na arquibancada de um estádio lotado, na Copa do Mundo de 2026"></picture><div class="in">
+<h1><span>Tutti</span> <span>Batista</span></h1>
+<div class="pe"><p><b>Radialista, viajante, torcedor e influenciador</b> apaixonado pela comunicação e por esportes</p>
+<div class="acoes"><a class="bt" href="https://www.youtube.com/channel/UCdKZwnMwSWZueC4mvR4-KTw">Assistir no YouTube</a><a class="lk" href="#contato">Trabalhar comigo</a></div></div>
+</div></section>
+
+<style>
+.redes ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;padding-block:48px;border-bottom:1px solid var(--fio)}
+.redes b{display:block;font-size:clamp(34px,4.4vw,56px);font-weight:400;letter-spacing:-.04em;line-height:1.1}
+.redes span,.redes a{color:var(--sub);font-size:16px}
+.redes a:hover{color:var(--ac)}
+@media(max-width:640px){.redes ul{grid-template-columns:1fr 1fr;gap:28px 20px}}
+</style>
+<section class="redes" aria-label="Seguidores"><div class="in"><ul>
+<li><b>450 mil</b><a href="https://www.tiktok.com/@tuttibatista">TikTok</a></li>
+<li><b>302,9 mil</b><span>Kwai</span></li>
+<li><b>223 mil</b><a href="https://www.youtube.com/channel/UCdKZwnMwSWZueC4mvR4-KTw">YouTube</a></li>
+<li><b>136 mil</b><a href="https://www.instagram.com/tuttibatista/">Instagram</a></li>
+</ul></div></section>
+
+<style>
+.hoje.band{padding-bottom:0}
+.hoje h2{margin-bottom:clamp(32px,4vw,52px)}
+.hoje ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.4vw,32px)}
+.hoje img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.hoje h3{font-size:clamp(22px,2.3vw,30px);letter-spacing:-.03em;line-height:1.2;margin:18px 0 6px}
+@media(max-width:700px){.hoje ul{grid-template-columns:1fr;gap:44px}}
+</style>
+<section class="hoje band" id="hoje"><div class="in">
+<h2>Onde estou hoje</h2>
+<ul>
+<li><img src="img/h-energia2.jpg" width="1100" height="1375" alt="Tutti, com a camisa da Energia 97 e credencial da Copa, entrevista um homem na frente do estádio de Nova York e Nova Jersey"><h3>Repórter da Energia 97</h3><p>No rádio e no estúdio, desde 2023.</p></li>
+<li><img src="img/h-emais.jpg" width="1100" height="1375" alt="Tutti segura a taça da Libertadores ao lado do painel da e-mais"><h3>Embaixador da E-mais</h3><p>Viagens esportivas para quem quer ver o jogo de perto.</p></li>
+<li><img src="img/h-solides.jpg" width="1100" height="1375" alt="Selfie do Tutti com a camisa da Sólides na frente do estande da marca"><h3>Embaixador da Sólides</h3><p>A líder em gestão com o Tutti em toda cobertura esportiva, em lives, Reels e stories.</p></li>
+</ul></div></section>
+
+<style>
+.quem .cab{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px clamp(28px,5vw,72px);align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+.quem .cab p{font-size:20px}
+.quem .g{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.quem .q{position:relative}.quem .q>img:first-child{width:100%;height:100%;object-fit:cover}
+.quem .carimbo{border:0;padding:0;background:none;cursor:pointer;position:absolute;width:36%;right:-7%;bottom:-6%;rotate:8deg;filter:drop-shadow(0 12px 14px rgba(0,0,0,.5))}
+.carimbo img{width:100%;transition:scale .3s}.carimbo:hover img{scale:1.04}
+.vd2{border:0;padding:0;background:none;font:inherit;color:var(--tx);text-decoration:underline;text-underline-offset:4px;cursor:pointer;white-space:nowrap}.vd2:hover{color:var(--ac)}
+.dip{border:0;padding:0;background:none;width:min(1000px,94vw);max-width:none;color:var(--tx)}.dip::backdrop{background:rgba(4,12,8,.88)}
+.dip img{width:100%;max-height:82vh;object-fit:contain}.dip form{text-align:center;margin-top:16px}.dip .bt{border:0;font-family:inherit;font-size:17px;cursor:pointer}
+.carimbo.vai{animation:carimba .9s cubic-bezier(.3,1.5,.5,1) both}
+@keyframes carimba{0%{scale:1.9;opacity:0;rotate:-14deg}45%{scale:.93;opacity:1;rotate:10deg}70%{scale:1.03}100%{scale:1;opacity:1;rotate:8deg}}
+.fatos{display:grid;align-content:space-between}
+.fatos li{padding:18px 0;border-top:1px solid var(--fio);color:var(--sub)}
+.fatos b{display:block;color:var(--tx);font-size:22px;font-weight:500;letter-spacing:-.015em;line-height:1.35}
+@media(max-width:800px){.quem .cab,.quem .g{grid-template-columns:1fr}.quem .carimbo{right:-2%}}
+</style>
+<section class="quem band" id="quem"><div class="in">
+<div class="cab"><h2>Radialista de formação, torcedor desde sempre</h2><p>Formado em Rádio, TV e Internet pela Cásper Líbero. Passei por redação, estúdio e arquibancada antes de juntar tudo nas minhas redes. <button type="button" class="vd2" data-dip>Ver diploma</button></p></div>
+<div class="g"><div class="q"><img src="img/coletiva.jpg" width="1400" height="1493" alt="Tutti sentado na bancada da sala de coletivas da Seleção Brasileira"><button type="button" class="carimbo" data-dip aria-label="Ver o diploma"><img src="img/selo-formatura.webp" width="756" height="970" alt="Selo de formatura: bacharel em Rádio, TV e Internet pela Cásper Líbero"></button></div>
+<ul class="fatos">
+<li><b>Repórter e comentarista</b>Energia 97, no rádio</li>
+<li><b>Criador de conteúdo</b>Mais de 1 milhão de seguidores somando as redes</li>
+<li><b>Embaixador de marcas</b>Sólides e e-mais hoje, Bridgestone na Libertadores antes</li>
+<li><b>Fluente em inglês e espanhol</b>Entrevista com torcedor de qualquer lugar</li>
+</ul></div>
+</div><dialog class="dip" aria-label="Diploma"><img src="img/diploma.webp" width="1755" height="1240" loading="lazy" alt="Certificado da Faculdade Cásper Líbero: bacharel em Rádio, TV e Internet, com o número do RG coberto"><form method="dialog"><button class="bt">Fechar</button></form></dialog>
+</section>
+
+<style>
+.hist.band{padding-top:0}
+.hist .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:36px clamp(40px,8vw,128px);align-items:center}
+.hist h2{margin-bottom:28px}.hist .ab{color:var(--tx);font-size:clamp(22px,2vw,26px);line-height:1.4;letter-spacing:-.015em;margin-bottom:24px}.hist p{font-size:20px;margin-bottom:18px}.hist .fim{color:var(--tx);margin:28px 0 0}
+.play{position:relative;display:block;overflow:hidden}
+.play img{width:100%;aspect-ratio:960/1312;object-fit:cover;transition:scale .6s cubic-bezier(.2,.7,.2,1)}.play:hover img{scale:1.03}
+.play::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 60%,rgba(0,0,0,.35))}
+.play span{position:absolute;left:14px;bottom:14px;z-index:1;display:flex;align-items:center;gap:14px;font-weight:500;padding:6px 24px 6px 6px;border-radius:99px;background:rgba(8,22,15,.86)}
+.play svg{flex:none;width:48px;height:48px;padding:12px 10px 12px 14px;border-radius:50%;background:var(--tx);fill:var(--fundo);transition:background .2s}.play:hover svg{background:var(--ac)}
+@media(max-width:800px){.hist .g{grid-template-columns:1fr}}
+</style>
+<section class="hist band" id="historia"><div class="in g">
+<div><h2>Minha história</h2>
+<p class="ab">Cria de Osasco. Antes de ter credencial, eu já levava a câmera para a arquibancada: em 2018, gravava vlog no meio de todas as torcidas.</p>
+<p>Em 2021, com 20 anos, eu estudava na Cásper Líbero e trabalhava na produção da TV Gazeta. Larguei tudo para correr atrás de um sonho que parecia distante. Entre quase 97 mil vídeos, cheguei à final do Microfone Aberto, ao vivo na Band. No mesmo ano venci o Best of the Net, da Bridgestone, e vi de perto a final da Libertadores, no Uruguai.</p>
+<p>Foi só a primeira. Contando com ela, já são cinco finais de Libertadores, mais duas Copas do Mundo. Em 2023, entrei para a Energia 97, onde sempre sonhei estar. Por ela, fiz duas coberturas históricas nos EUA: o Super Mundial, em 2025, e a Copa do Mundo, em 2026. Em 2026, passei 39 dias na Copa com o Kwai e entrei na zona mista para perguntar em português, inglês e espanhol.</p>
+<p>Hoje são mais de 1 milhão de seguidores somando as redes, e eu continuo indo para a arquibancada, mas também pro campo e com microfone na mão.</p>
+<p class="fim">Mas melhor do que eu contar tudo isso é você assistir.</p></div>
+<a class="play" href="https://www.instagram.com/reel/DZAfQBwJob7/" target="_blank" rel="noopener"><img src="img/historia.jpg" width="960" height="1312" alt="Tutti de costas, com a camiseta Tutti Copa 26 e uma mochila cheia de bandeiras dos países onde esteve"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Assistir no Instagram</span></a>
+</div></section>
+
+<style>
+.rep{background:var(--alto)}
+.casos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,4vw,56px) clamp(20px,2.4vw,32px)}
+.casos img{width:100%;aspect-ratio:25/18;object-fit:cover}
+.casos h3{font-size:clamp(24px,2.6vw,34px);letter-spacing:-.03em;margin:18px 0 6px}
+.nomes{margin-top:clamp(56px,7vw,96px);padding-top:28px;border-top:1px solid var(--fio)}
+.nomes h3{font-size:17px;color:var(--sub);font-weight:400;margin-bottom:16px}
+.nomes p{max-width:none;color:inherit;font-size:clamp(26px,3.6vw,46px);line-height:1.25;letter-spacing:-.035em}
+.cab2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px clamp(28px,5vw,72px);align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+.cab2 p{font-size:20px}
+.vd{aspect-ratio:16/9;position:relative;background:#000}
+.rep .casos img{aspect-ratio:16/9;object-position:50% 22%}
+.vd video{display:block;width:100%;height:100%;object-fit:cover}
+.vd button{position:absolute;inset:0;width:100%;border:0;padding:0;background:linear-gradient(transparent 50%,rgba(0,0,0,.45));cursor:pointer;display:flex;align-items:flex-end}
+.vd button svg{width:56px;height:56px;margin:18px;padding:15px 13px 15px 17px;border-radius:50%;background:var(--tx);fill:var(--fundo);transition:background .2s}
+.vd a{display:block;height:100%}.vd a img{display:block;width:100%;height:100%;object-fit:cover}.vd a::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(0,0,0,.45))}.vd a svg{position:absolute;z-index:1;left:0;bottom:0;width:56px;height:56px;margin:18px;padding:15px 13px 15px 17px;border-radius:50%;background:var(--tx);fill:var(--fundo);transition:background .2s}.vd a:hover svg{background:var(--ac)}
+.vd button:hover svg{background:var(--ac)}.vd button:focus-visible{outline-offset:-4px}
+.vd.on button{display:none}.vd.on video{object-fit:contain}
+.rep .nomes p{font-size:clamp(22px,2.6vw,34px)}
+.materia{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px clamp(28px,5vw,72px);align-items:center;margin-top:clamp(56px,7vw,96px)}
+.materia img{width:min(100%,330px);justify-self:center;align-self:end}.materia+.nomes{margin-top:0}.materia h3{font-size:clamp(28px,3.4vw,44px);letter-spacing:-.035em;line-height:1.1;margin-bottom:14px;text-wrap:balance}.materia .lk{margin-top:8px;text-decoration:underline}
+@media(max-width:700px){.cab2,.casos,.materia{grid-template-columns:1fr}.materia img{order:2;width:min(78%,300px)}}
+</style>
+<section class="rep band" id="reporter"><div class="in">
+<div class="cab2"><h2>Como repórter</h2><p>Do estúdio à beira do campo, com microfone na mão.</p></div>
+<div class="casos">
+<article><div class="vd"><video id="v-xsports" src="vid/xsports.mp4" poster="vid/xsports.jpg" width="960" height="540" preload="none" playsinline aria-label="Tutti ao vivo na XSports, na beira do gramado"></video><button type="button" aria-label="Assistir: XSports"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></div><h3>XSports</h3><p>Repórter de campo. Entrada ao vivo no pré-jogo de Palmeiras x Remo, pela Copinha de 2026.</p></article>
+<article><div class="vd"><video id="v-energia" src="vid/energia.mp4" poster="vid/energia.jpg" width="960" height="540" preload="none" playsinline aria-label="Tutti entrevista uma colombiana ao vivo para a Energia 97 na porta do estádio"></video><button type="button" aria-label="Assistir: Energia 97 na Copa"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></div><h3>Energia 97 na Copa</h3><p>Entrevista ao vivo com uma colombiana na porta do estádio, no dia de Argentina x Suíça.</p></article>
+<article><div class="vd"><video id="v-coletiva" src="vid/coletiva.mp4" poster="vid/coletiva.jpg" width="960" height="540" preload="none" playsinline aria-label="Tutti faz pergunta na sala de coletiva da Seleção"></video><button type="button" aria-label="Assistir: Coletiva da Seleção"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></div><h3>Coletiva da Seleção</h3><p>Pergunta para Igor Thiago na entrevista coletiva do Brasil, durante a Copa.</p></article>
+<article><div class="vd"><video id="v-zona" src="vid/zona.mp4" poster="vid/zona.jpg" width="960" height="540" preload="none" playsinline aria-label="Tutti pergunta e Matheus Cunha responde na zona mista da Copa"></video><button type="button" aria-label="Assistir: Zona mista"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></div><h3>Zona mista</h3><p>Minha pergunta ao Matheus Cunha sobre a comemoração no fim do jogo, e a resposta dele, na Copa de 2026.</p></article>
+<article><div class="vd"><a href="https://www.youtube.com/watch?v=GxNm3vK9Gl0" target="_blank" rel="noopener" aria-label="Assistir no YouTube: Corinthians 2x0 Atlético Mineiro"><img src="vid/vlog-arena.jpg" width="1200" height="675" alt="Capa do vídeo no YouTube: Tutti com a mão na boca, no meio da torcida do Atlético na Arena Corinthians, e o texto virada histórica"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></a></div><h3>Vlogs no YouTube</h3><p>Na torcida visitante na Arena Corinthians, em Corinthians 2x0 Atlético Mineiro. O vídeo mais visto do canal, com 338 mil visualizações.</p></article>
+<article><div class="vd"><video id="v-estadio97" src="vid/estadio97.mp4" poster="vid/estadio97.jpg" width="960" height="540" preload="none" playsinline aria-label="Tutti ao vivo no Estádio 97, na véspera da final da Libertadores"></video><button type="button" aria-label="Assistir: Estádio 97"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></div><h3>Estádio 97</h3><p>Ao vivo do Uruguai no programa de futebol da Energia 97 FM, na véspera da final da Libertadores de 2026.</p></article>
+</div>
+<article class="materia"><img src="img/gazeta-celular.webp" width="438" height="769" alt="Celular com a matéria do Tutti Batista aberta no site da Gazeta Esportiva, com a assinatura dele"><div><h3>Meu texto na Gazeta Esportiva</h3><p>“Yago Pikachu fala sobre o bom momento do Fortaleza”, matéria de 28 de julho de 2021, com o time em terceiro no Brasileirão.</p><a class="lk" href="https://www.gazetaesportiva.com/times/fortaleza/yago-pikachu-fala-sobre-o-bom-momento-do-fortaleza-nem-o-torcedor-mais-fanatico-apostaria/" target="_blank" rel="noopener">Ler a matéria</a></div></article>
+<div class="nomes"><h3>Também já passei por</h3><p>TV Gazeta, na produção do Mesa Redonda e do Gazeta Esportiva, e XSports, na reportagem</p></div>
+</div></section>
+
+<style>
+.idi.band{padding-bottom:0}
+.idi .g{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,2.4vw,32px);align-items:start}
+.idi .t{padding-right:clamp(0px,3vw,48px);align-self:center}.idi .t p{font-size:20px;margin-top:24px}
+.idi .vd{aspect-ratio:9/16}
+.idi h3{font-size:clamp(24px,2.6vw,34px);letter-spacing:-.03em;margin:18px 0 6px}
+@media(max-width:900px){.idi .g{grid-template-columns:1fr 1fr}.idi .t{grid-column:1/-1;padding:0 0 16px}}
+@media(max-width:560px){.idi .g{grid-template-columns:1fr;gap:44px}.idi .t{padding:0}}
+</style>
+<section class="idi band" id="idiomas"><div class="in g">
+<div class="t"><h2>Falo inglês e espanhol</h2><p>Sou fluente nos dois. Na Copa de 2026, fui para a zona mista e perguntei para os jogadores na língua deles.</p></div>
+<article><div class="vd"><video id="v-ingles" src="vid/ingles.mp4" poster="vid/ingles.jpg" width="540" height="960" preload="none" playsinline aria-label="Tutti entrevista em inglês o goleiro da Noruega na zona mista da Copa"></video><button type="button" aria-label="Assistir: entrevista em inglês"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></div><h3>Em inglês</h3><p>Com o goleiro da Noruega, depois do jogo contra o Brasil: e a frase do Haaland de que o Brasil era o favorito?</p></article>
+<article><div class="vd"><video id="v-espanhol" src="vid/espanhol.mp4" poster="vid/espanhol.jpg" width="540" height="960" preload="none" playsinline aria-label="Tutti entrevista em espanhol um jogador da Argentina na zona mista da Copa"></video><button type="button" aria-label="Assistir: entrevista em espanhol"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></div><h3>Em espanhol</h3><p>Com um jogador da Argentina, antes da semifinal: quem seria mais difícil, Brasil ou Inglaterra?</p></article>
+</div></section>
+
+<style>
+.copas .cab{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) auto;gap:20px clamp(28px,4vw,60px);align-items:end;margin-bottom:clamp(32px,4vw,52px)}
+.copas .cab p{font-size:20px}
+.setas{display:flex;gap:10px}
+.setas button{width:50px;height:50px;border-radius:50%;border:1px solid rgba(241,245,242,.4);background:none;color:var(--tx);cursor:pointer;display:grid;place-items:center}.setas button:hover{background:var(--tx);color:var(--fundo)}
+.setas svg{width:20px;fill:none;stroke:currentColor;stroke-width:1.8}
+.fita{--g:max(5vw,20px,calc((100vw - 1240px)/2 + 5vw));display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--g);padding-inline:var(--g);scrollbar-width:none}
+.fita::-webkit-scrollbar{display:none}
+.fita figure{flex:none;width:min(78vw,430px);scroll-snap-align:start}
+.fita img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.fita figcaption{display:flex;justify-content:space-between;gap:16px;padding-top:14px;font-size:16px}.fita figcaption span{color:var(--sub)}
+@media(max-width:800px){.copas .cab{grid-template-columns:1fr}}
+.tempo{position:relative;display:flex;margin-top:clamp(52px,6vw,84px);padding-right:26px}
+.tempo::before{content:"";position:absolute;left:0;right:6px;top:151px;height:3px;background:var(--ac)}
+.tempo::after{content:"";position:absolute;right:0;top:144px;border:8px solid transparent;border-left:13px solid var(--ac);border-right:0}
+.tempo section{flex:var(--n) 1 0}
+.tempo h3{font-size:clamp(28px,2.7vw,36px);font-weight:400;letter-spacing:-.04em;line-height:1.1;height:54px}
+.tempo ol{list-style:none;margin:0;padding:0;display:flex}
+.tempo li{flex:1 1 0;position:relative;padding-right:5px}
+.pino{position:relative;display:block;width:60px;height:88px}
+.pino>svg{width:60px;height:80px;overflow:visible;filter:drop-shadow(0 6px 8px rgba(0,0,0,.45))}
+.pino img,.pino em{position:absolute;right:-7px;top:38px;height:26px;border:2.5px solid var(--fundo);border-radius:99px;background:var(--fundo)}
+.pino img{width:26px}.pino em{padding:0 6px;font:600 13px/21px "Hanken Grotesk",Arial,sans-serif;color:var(--fundo);background:var(--tx)}
+.tempo li::before{content:"";position:absolute;left:23px;top:91px;width:14px;height:14px;border-radius:50%;background:var(--fundo);border:3px solid var(--ac);z-index:1}
+.tempo b{display:block;margin-top:32px;font-size:14px;letter-spacing:-.02em;font-weight:500;line-height:1.25}
+.tempo small{display:block;font-size:14px;line-height:1.35;color:var(--sub);margin-top:3px}
+.trilho{overflow-x:auto;scrollbar-width:thin;scrollbar-color:var(--ac) transparent;padding-bottom:14px}.trilho{margin-left:-4px;padding-left:4px}.tempo{min-width:1100px}
+@media(max-width:640px){.tempo{display:block;min-width:0;padding:0 0 22px 0}.tempo::before{left:29px;right:auto;top:8px;bottom:6px;width:3px;height:auto}.tempo::after{right:auto;left:22px;top:auto;bottom:-4px;border:8px solid transparent;border-top:13px solid var(--ac);border-bottom:0}
+.tempo h3{height:auto;padding:18px 0 14px 84px}.tempo section:first-child h3{padding-top:0}.tempo ol{display:block}.tempo li{display:grid;grid-template-columns:60px minmax(0,1fr);gap:0 24px;min-height:98px;padding:0 0 10px}.tempo li::before{display:none}.pino{grid-row:1/3}.tempo b{margin:0;align-self:end;font-size:18px;letter-spacing:0}.tempo small{font-size:16px}}
+</style>
+<section class="copas band" id="coberturas">
+<div class="in cab"><h2>Onde o futebol estava, eu fui</h2><p>Copas, Mundiais, finais de Libertadores e Sul-Americana.</p>
+<div class="setas"><button id="ant" aria-label="Foto anterior"><svg viewBox="0 0 20 20"><path d="M12 4 6 10l6 6"/></svg></button><button id="prox" aria-label="Próxima foto"><svg viewBox="0 0 20 20"><path d="m8 4 6 6-6 6"/></svg></button></div></div>
+<div class="fita" id="fita" tabindex="0" role="group" aria-label="Fotos das coberturas de 2021 a 2026">
+<figure><img src="img/c-2021.jpg" width="1000" height="1250" alt="Tutti de braços abertos na beira do gramado do estádio Centenário, em Montevidéu"><figcaption>Libertadores, Montevidéu<span>2021</span></figcaption></figure>
+<figure><img src="img/c-2022a.jpg" width="1000" height="1250" alt="Tutti agachado no gramado da final de Guayaquil, de camisa vermelha e chapéu"><figcaption>Libertadores, Guayaquil<span>2022</span></figcaption></figure>
+<figure><img src="img/g-catar.jpg" width="1000" height="1160" alt="Tutti com torcedores enrolados na bandeira do Brasil, com a taça gigante no gramado ao fundo"><figcaption>Copa do Mundo, Catar<span>2022</span></figcaption></figure>
+<figure><img src="img/g-torcida.jpg" width="1000" height="1250" alt="Selfie do Tutti com o rosto pintado de verde e amarelo na arquibancada"><figcaption>Na torcida, Catar<span>2022</span></figcaption></figure>
+<figure><img src="img/c-2024a.jpg" width="1000" height="1250" alt="Tutti segura o cachecol da final da Copa América em Miami"><figcaption>Copa América, Miami<span>2024</span></figcaption></figure>
+<figure><img src="img/c-2024b.jpg" width="1000" height="1250" alt="Tutti entre torcedores do Botafogo na final da Libertadores, em Buenos Aires"><figcaption>Libertadores, Buenos Aires<span>2024</span></figcaption></figure>
+<figure><img src="img/c-2025a.jpg" width="1000" height="1250" alt="Selfie do Tutti no estádio com a torcida do Palmeiras, no Mundial de Clubes"><figcaption>Mundial de Clubes, EUA<span>2025</span></figcaption></figure>
+<figure><img src="img/c-2025b.jpg" width="1000" height="1250" alt="Selfie do Tutti no estádio da final da Libertadores em Lima, com montanhas ao fundo"><figcaption>Libertadores, Lima<span>2025</span></figcaption></figure>
+<figure><img src="img/g-houston.jpg" width="1000" height="1250" alt="Tutti credenciado na beira do gramado do estádio de Houston"><figcaption>Copa do Mundo, Houston<span>2026</span></figcaption></figure>
+<figure><img src="img/g-imprensa.jpg" width="1000" height="1250" alt="Tutti com microfone azul no meio de jornalistas e câmeras"><figcaption>Cobertura da FIFA World Cup<span>2026</span></figcaption></figure>
+<figure><img src="img/g-ny.jpg" width="1000" height="1250" alt="Bastidor da gravação do Tutti com Cafú num terraço com os prédios de Nova York ao fundo"><figcaption>Gravação com Cafú em Nova York<span>2026</span></figcaption></figure>
+</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<path id="pin" d="M30 79C26 66 3 50 3 29a27 27 0 0 1 54 0c0 21-23 37-27 50z" fill="#0b6b3d" stroke="#f3f4f3" stroke-width="3"/>
+<g id="t-lib" fill="#dfe5e2"><path d="M20 12h20l-2 11c-1 5-4 8-8 8s-7-3-8-8z"/><path d="M28 30h4v6h-4z"/><path d="M23 36h14v4H23zM21 41h18v5H21z"/><path d="M18 14h-4v5c0 3 3 5 6 5M42 14h4v5c0 3-3 5-6 5" fill="none" stroke="#dfe5e2" stroke-width="2.4"/><path d="M24 15h3v11c-2-2-3-5-3-8z" fill="#fff"/></g>
+<g id="t-sul" fill="#cfd8d4"><path d="M22 11h16c0 6-2 9-5 11v7l5 5H22l5-5v-7c-3-2-5-5-5-11z"/><path d="M20 36h20v4H20zM22 41h16v5H22z"/><path d="M25 13h3c0 4 0 6 1 8-3-2-4-5-4-8z" fill="#fff"/></g>
+<g id="t-cdb" fill="#f0c75e"><path d="M21 13h18v8c0 6-4 10-9 10s-9-4-9-10z"/><path d="M21 15c-9-1-9 11 2 11M39 15c9-1 9 11-2 11" fill="none" stroke="#f0c75e" stroke-width="2.6"/><path d="M28 30h4v7h-4zM22 37h16v4H22zM20 42h20v4H20z"/><path d="M24 15h3v11c-2-1-3-3-3-6z" fill="#fff3c9"/></g>
+<g id="t-copa" fill="#f0c75e"><circle cx="30" cy="19" r="8.5"/><path d="M22 24c1 8 4 9 4 15h8c0-6 3-7 4-15-4 5-12 5-16 0z"/><path d="M23 40h14v6H23z"/><path d="M25 17c1-3 3-4 5-4" fill="none" stroke="#fff3c9" stroke-width="2.4" stroke-linecap="round"/></g>
+<g id="t-mun" fill="#f0c75e"><circle cx="30" cy="22" r="6"/><ellipse cx="30" cy="22" rx="14" ry="5" fill="none" stroke="#f0c75e" stroke-width="2.4"/><ellipse cx="30" cy="22" rx="5" ry="12" fill="none" stroke="#f0c75e" stroke-width="2.2"/><path d="M28 34h4v5h-4zM22 39h16v3H22zM20 43h20v3H20z"/></g>
+<g id="t-ame" fill="#dfe5e2"><path d="M18 14h24l-3 8c-1 3-4 5-9 5s-8-2-9-5z"/><path d="M27 27h6l2 6H25z"/><path d="M22 34h16v5H22zM19 40h22v6H19z"/><path d="M23 16h4l1 8c-2 0-3-1-4-3z" fill="#fff"/></g>
+</defs></svg>
+<div class="in"><div class="trilho" tabindex="0" role="group" aria-label="Linha do tempo das coberturas"><div class="tempo">
+<section style="--n:3"><h3>2021</h3><ol><li><span class="pino"><svg viewBox="0 0 60 80" aria-hidden="true"><use href="#pin"/><use href="#t-lib"/></svg><img src="img/b/uy.svg" width="26" height="26" alt="Bandeira: Uruguai"></span><b>Libertadores</b><small>Uruguai</small></li><li><span class="pino"><svg viewBox="0 0 60 80" aria-hidden="true"><use href="#pin"/><use href="#t-cdb"/></svg><em>CWB</em></span><b>Copa do Brasil</b><small>Curitiba</small></li><li><span class="pino"><svg viewBox="0 0 60 80" aria-hidden="true"><use href="#pin"/><use href="#t-mun"/></svg><img src="img/b/ae.svg" width="26" height="26" alt="Bandeira: Emirados Árabes"></span><b>Mundial de Clubes</b><small>Emirados Árabes</small></li></ol></section>
+<section style="--n:3"><h3>2022</h3><ol><li><span class="pino"><svg viewBox="0 0 60 80" aria-hidden="true"><use href="#pin"/><use href="#t-lib"/></svg><img src="img/b/ec.svg" width="26" height="26" alt="Bandeira: Equador"></span><b>Libertadores</b><small>Equador</small></li><li><span class="pino"><svg viewBox="0 0 60 80" aria-hidden="true"><use href="#pin"/><use href="#t-sul"/></svg><img src="img/b/ar.svg" width="26" height="26" alt="Bandeira: Argentina"></span><b>Sul-Americana</b><small>Argentina</small></li><li><span class="pino"><svg viewBox="0 0 60 80" aria-hidden="true"><use href="#pin"/><use href="#t-copa"/></svg><img src="img/b/qa.svg" width="26" height="26" alt="Bandeira: Catar"></span><b>Copa do Mundo</b><small>Catar</small></li></ol></section>
+<section style="--n:2"><h3>2024</h3><ol><li><span class="pino"><svg viewBox="0 0 60 80" aria-hidden="true"><use href="#pin"/><use href="#t-ame"/></svg><img src="img/b/us.svg" width="26" height="26" alt="Bandeira: Estados Unidos"></span><b>Copa América</b><small>Estados Unidos</small></li><li><span class="pino"><svg viewBox="0 0 60 80" aria-hidden="true"><use href="#pin"/><use href="#t-lib"/></svg><img src="img/b/ar.svg" width="26" height="26" alt="Bandeira: Argentina"></span><b>Libertadores</b><small>Argentina</small></li></ol></section>
+<section style="--n:2"><h3>2025</h3><ol><li><span class="pino"><svg viewBox="0 0 60 80" aria-hidden="true"><use href="#pin"/><use href="#t-mun"/></svg><img src="img/b/us.svg" width="26" height="26" alt="Bandeira: Estados Unidos"></span><b>Mundial de Clubes</b><small>Estados Unidos</small></li><li><span class="pino"><svg viewBox="0 0 60 80" aria-hidden="true"><use href="#pin"/><use href="#t-lib"/></svg><img src="img/b/pe.svg" width="26" height="26" alt="Bandeira: Peru"></span><b>Libertadores</b><small>Peru</small></li></ol></section>
+<section style="--n:2"><h3>2026</h3><ol><li><span class="pino"><svg viewBox="0 0 60 80" aria-hidden="true"><use href="#pin"/><use href="#t-copa"/></svg><img src="img/b/us.svg" width="26" height="26" alt="Bandeira: Estados Unidos"></span><b>Copa do Mundo</b><small>Estados Unidos</small></li><li><span class="pino"><svg viewBox="0 0 60 80" aria-hidden="true"><use href="#pin"/><use href="#t-lib"/></svg><img src="img/b/uy.svg" width="26" height="26" alt="Bandeira: Uruguai"></span><b>Libertadores</b><small>Uruguai</small></li></ol></section>
+</div></div></div></section>
+
+<style>
+.inf{background:#f2ede1;color:#0a1d14;--sub:#55604f;--fio:rgba(10,29,20,.18);--ac:#0b5c38}
+.inf .cab{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px clamp(28px,5vw,72px);align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+.inf .cab p{font-size:20px}
+.marcas{margin-top:clamp(64px,8vw,112px);padding-top:clamp(40px,5vw,64px);border-top:1px solid var(--fio)}
+.marcas h3{font-size:clamp(28px,3.4vw,44px);letter-spacing:-.035em;line-height:1.1;text-wrap:balance}
+.marcas ul{--g:clamp(28px,4vw,56px);display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(44px,5vw,64px) var(--g);align-items:center;margin-top:clamp(40px,5vw,64px)}.marcas li{width:calc((100% - 4*var(--g))/5 - .1px)}
+.marcas li{display:grid;place-items:center}
+.marcas img{width:min(100%,calc(178px*var(--w)))}
+.inf .tres{grid-template-columns:repeat(3,minmax(0,1fr))}.tres h3{font-size:clamp(22px,2.3vw,30px)}
+@media(max-width:700px){.inf .tres{grid-template-columns:1fr}.inf .cab{grid-template-columns:1fr}.marcas ul{--g:26px;row-gap:40px}.marcas li{width:calc((100% - 2*var(--g))/3 - .1px)}.marcas img{width:calc(86%*var(--w))}}
+</style>
+<section class="inf band" id="influenciador"><div class="in">
+<div class="cab"><h2>Como influenciador</h2><p>A marca entra no conteúdo que a torcida já assiste.</p></div>
+<div class="casos tres">
+<article><img src="img/m-kwai.jpg" width="1100" height="792" alt="Tutti entrevista um homem de camiseta branca com o microfone do Kwai"><h3>Kwai</h3><p>Squad da #TorcidaNoKwai na Copa de 2026, com 39 dias de vídeo exclusivo nos Estados Unidos.</p></article>
+<article><img src="img/m-bridgestone.jpg" width="1100" height="792" alt="Tutti com o troféu do Best of the Net no palco da Bridgestone"><h3>Bridgestone</h3><p>Venci o Best of the Net e virei embaixador da marca na Conmebol Libertadores por dois anos.</p></article>
+<article><img src="img/m-tim.jpg" width="1100" height="792" alt="Tutti na tela do celular em comercial do Test Drive TIM"><h3>TIM</h3><p>Comercial do Test Drive TIM 5G, exibido na TV Globo.</p></article>
+</div>
+<div class="marcas"><h3>Marcas que confiaram no meu trabalho</h3><ul><li><img src="img/l-bridgestone.webp" width="531" height="69" alt="Bridgestone" style="--w:1.12"></li><li><img src="img/l-meta.webp" width="329" height="70" alt="Meta" style="--w:0.95"></li><li><img src="img/l-socios.webp" width="518" height="95" alt="Socios.com" style="--w:1.15"></li><li><img src="img/l-cocacola.webp" width="344" height="110" alt="Coca-Cola" style="--w:1"></li><li><img src="img/l-tiktok.webp" width="451" height="136" alt="TikTok" style="--w:1"></li><li><img src="img/l-wemobi.webp" width="409" height="99" alt="wemobi" style="--w:1.05"></li><li><img src="img/l-panini.webp" width="354" height="92" alt="Panini" style="--w:1"></li><li><img src="img/l-centauro.webp" width="700" height="119" alt="Centauro" style="--w:1.1"></li><li><img src="img/l-90min.webp" width="237" height="91" alt="90min" style="--w:0.9"></li><li><img src="img/l-umbro.webp" width="203" height="133" alt="Umbro" style="--w:0.72"></li><li><img src="img/l-adidas.webp" width="186" height="126" alt="adidas" style="--w:0.66"></li><li><img src="img/l-mcdonalds.webp" width="164" height="143" alt="McDonald’s" style="--w:0.52"></li><li><img src="img/l-redbull.webp" width="800" height="484" alt="Red Bull" style="--w:.78"></li><li><img src="img/l-astonmartin.svg" width="480" height="110" alt="Aston Martin" style="--w:1.08"></li><li><img src="img/l-ggpoker.webp" width="640" height="135" alt="GGPoker" style="--w:1.02"></li></ul></div>
+</div></section>
+
+<style>
+.pre{overflow-x:clip}
+.pre .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(64px,7vw,96px) clamp(20px,2.4vw,32px)}
+.pre .um{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:20px clamp(64px,8vw,112px);align-items:center}
+.pre .q{position:relative}.pre .q>img:first-child{width:100%}
+.pre article:not(.um) .q>img:first-child{aspect-ratio:4/3;object-fit:cover;object-position:0 95%}
+.pre h3{font-size:clamp(24px,2.6vw,34px);letter-spacing:-.03em;line-height:1.15;margin:20px 0 8px;text-wrap:balance}
+.pre .um h3{font-size:clamp(30px,3.5vw,46px);margin-top:0}
+.pend{position:absolute;top:-5px;transform-origin:50% 0;filter:drop-shadow(0 14px 14px rgba(0,0,0,.5))}
+.med{width:27%;right:-4%}
+.faixa{position:absolute;inset:0;overflow:hidden}.faixa img{position:absolute;width:104%;max-width:none;left:9.3%;top:25.4%;rotate:-47deg;transform-origin:93% 50%;filter:drop-shadow(0 10px 10px rgba(0,0,0,.45))}
+.pend.vai{animation:balanca 3.6s ease-out both}
+.faixa img.vai{animation:faixa 3.6s ease-out both}
+@keyframes faixa{0%,100%{rotate:-47deg}8%{rotate:-41.5deg}24%{rotate:-51.5deg}40%{rotate:-43.8deg}56%{rotate:-49.2deg}72%{rotate:-45.8deg}86%{rotate:-47.5deg}}
+@keyframes balanca{0%{rotate:0deg}8%{rotate:7deg}24%{rotate:-5.4deg}40%{rotate:3.8deg}56%{rotate:-2.4deg}72%{rotate:1.3deg}86%{rotate:-.5deg}100%{rotate:0deg}}
+@media(max-width:700px){.pre .g,.pre .um{display:block}.pre article+article{margin-top:64px}.pre .um h3{margin-top:20px}.med{width:27%;right:-4%}}
+</style>
+<section class="pre band" id="premios"><div class="in">
+<div class="cab2"><h2>Prêmios e indicações</h2></div>
+<div class="g">
+<article class="um"><div class="q"><img src="img/p-best.jpg" width="1251" height="1117" alt="Tutti com a camiseta Best of the Net e o troféu na mão, no palco da Bridgestone"><span class="faixa"><img src="img/faixa.webp" width="1474" height="207" alt="Faixa de campeão"></span></div><div><h3>Vencedor do Best of the Net</h3><p>Concurso da Bridgestone para escolher o melhor influenciador da internet, em 2021.</p></div></article>
+<article><div class="q"><img src="img/p-kwai26.jpg" width="1320" height="990" alt="Tutti de terno cinza, sorrindo ao lado do painel do Prêmio Kwai 2026"></div><h3>Indicado ao Prêmio Kwai</h3><p>Melhor criador de esportes do ano, na categoria Resenha do Controle, em 2026.</p></article>
+<article><div class="q"><img src="img/p-band.jpg" width="1320" height="812" alt="Tutti no estúdio do Jogo Aberto, com a legenda: finalista do Microfone Aberto, Tutti Batista participa ao vivo do programa"><img class="pend med" src="img/medalha.webp" width="576" height="1192" alt="Medalha de bronze, terceiro lugar"></div><h3>3º lugar no Microfone Aberto</h3><p>Reality da Band com o Kwai para achar o novo comentarista do Jogo Aberto. Foram quase 97 mil vídeos enviados, e cheguei à final, ao vivo no programa, em 2021.</p></article>
+</div></div></section>
+
+<style>
+@font-face{font-family:Abril;src:url(f/abril.woff2) format("woff2");font-display:swap}
+@font-face{font-family:OldSt;src:url(f/os4.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:OldSt;src:url(f/os7.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:LeagueG;src:url(f/lg.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Bevan;src:url(f/bevan.woff2) format("woff2");font-display:swap}
+.imp{overflow:hidden}
+.imp .cab2{margin-bottom:clamp(40px,5vw,64px)}
+.rec{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:26px 22px;align-items:start}
+.rec li{filter:drop-shadow(0 2px 2px rgba(0,0,0,.35)) drop-shadow(0 16px 22px rgba(0,0,0,.38));rotate:var(--tor,0deg);transition:rotate .35s cubic-bezier(.2,.7,.2,1),translate .35s cubic-bezier(.2,.7,.2,1)}
+.rec li:hover,.rec li:focus-within{rotate:0deg;translate:0 -6px;z-index:3}
+.rec a,.rec a:hover{text-decoration:none}.rec a{display:block;color:#1c1a17}.rec a:hover{color:#1c1a17}
+.rec a:focus-visible{outline:3px solid var(--ac);outline-offset:6px}
+.pp{display:block;padding:20px 24px 30px;background-color:var(--p,#efe7d4);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .16 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E");clip-path:polygon(0 4px,9% 0,23% 5px,41% 1px,58% 5px,77% 0,91% 4px,100% 1px,calc(100% - 4px) 22%,100% 47%,calc(100% - 5px) 71%,100% calc(100% - 8px),93% 100%,84% calc(100% - 7px),73% calc(100% - 1px),61% calc(100% - 8px),50% calc(100% - 2px),38% calc(100% - 9px),27% calc(100% - 1px),15% calc(100% - 7px),6% 100%,0 calc(100% - 6px),4px 68%,0 41%,5px 19%)}
+.jn{display:flex;justify-content:space-between;align-items:baseline;gap:4px 16px;flex-wrap:wrap;padding-bottom:7px;border-bottom:3px double #1c1a17;font-family:OldSt,Georgia,serif;margin-bottom:14px}
+.jn b{font-weight:700;font-size:20px;line-height:1.2}.jn i{font-style:normal;font-size:15px}
+.rec strong{display:block;font-weight:400;text-wrap:balance}
+.rec mark{color:inherit;background:linear-gradient(transparent 12%,rgba(226,184,60,.72) 12%,rgba(226,184,60,.72) 90%,transparent 90%);padding-inline:.08em;margin-inline:-.08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.cp{display:block;font:400 18px/1.42 OldSt,Georgia,serif;margin-top:12px}.cp img{display:block;width:100%;height:auto;mix-blend-mode:multiply;margin-bottom:12px}
+.t-lead strong{font:400 clamp(38px,4.5vw,60px)/1.02 Abril,Georgia,serif}
+.t-fat strong{font:400 clamp(28px,2.7vw,36px)/1.1 Abril,Georgia,serif}
+.t-class strong{font:700 clamp(27px,2.5vw,33px)/1.12 OldSt,Georgia,serif}
+.t-cond strong{font:400 clamp(35px,3.4vw,46px)/1 LeagueG,Impact,sans-serif;text-transform:uppercase;letter-spacing:.004em}
+.t-slab strong{font:400 clamp(23px,2.1vw,28px)/1.22 Bevan,Rockwell,serif}
+.r-b strong{font-size:clamp(40px,4.7vw,64px)}.r-c strong{font-size:clamp(29px,3vw,40px)}.r-e strong{font-size:clamp(38px,4.6vw,62px)}.r-f strong{font-size:clamp(25px,2.7vw,36px)}.r-h strong{font-size:clamp(25px,2.9vw,38px)}.r-g strong{font-size:clamp(28px,3.1vw,42px)}
+.r-a{grid-area:1/1/3/8;--tor:-1.1deg}.r-b{grid-area:1/8/2/13;--tor:1.5deg;--p:#f4efe2}.r-c{grid-area:2/8/3/13;--tor:-1.3deg;--p:#e9dfc6}
+.r-d{grid-area:3/7/5/13;--tor:1.2deg;--p:#f2ead8}.r-e{grid-area:3/1/4/7;--tor:-1.6deg;--p:#eee5cf}.r-f{grid-area:4/1/5/7;--tor:1deg;--p:#f5f0e4}
+.r-g{grid-area:5/1/6/8;--tor:.9deg;--p:#f3ecdb}.r-h{grid-area:5/8/6/13;--tor:-1.4deg;--p:#ebe1c9}
+.r-j{grid-area:6/1/7/8;--tor:-1deg;--p:#efe6d1}.r-i{grid-area:6/8/7/13;--tor:1.4deg;--p:#f5f0e3}
+.r-j .cp{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;align-items:start}.r-j .cp img{margin:0}
+@media(max-width:800px){.imp .rec{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(5vw,20px));padding:14px max(5vw,20px) 40px;scrollbar-width:none;align-items:center}.rec::-webkit-scrollbar{display:none}.rec li{flex:0 0 min(82vw,340px);scroll-snap-align:center}.pp{padding:18px 18px 28px}.t-lead strong{font-size:36px}.r-j .cp{display:block}.r-j .cp img{margin-bottom:12px}}
+@media(prefers-reduced-motion:reduce){.rec li{transition:none}}
+</style>
+<section class="imp band" id="imprensa"><div class="in">
+<div class="cab2"><h2>Saiu na imprensa</h2><p>De 2021 até a Copa de 2026. Clique no recorte para ler a matéria.</p></div>
+<ul class="rec" role="list">
+<li class="r-a t-lead"><a href="https://www.band.com.br/esportes/futebol/palmeiras-tem-mundial-tutti-batista-encara-polemica-na-final-do-microfone-aberto-no-kwai-16353301" target="_blank" rel="noopener"><span class="pp"><span class="jn"><b>Band</b><i>8 de junho de 2021</i></span><strong>Palmeiras tem Mundial? <mark>Tutti Batista</mark> encara polêmica na final…</strong><span class="cp"><img src="img/r-band.webp" width="720" height="532" loading="lazy" alt="Tutti sorri no estúdio do Jogo Aberto"><span>Finalista do Microfone Aberto, debati ao vivo com Renata Fan, Denílson e Ronaldo no Jogo Aberto.</span></span></span></a></li>
+<li class="r-b t-cond"><a href="https://www.band.com.br/esportes/jogo-aberto/noticias/microfone-aberto-no-kwai-conheca-os-24-classificados-a-segunda-fase-do-reality-16343798" target="_blank" rel="noopener"><span class="pp"><span class="jn"><b>Band</b><i>6 de abril de 2021</i></span><strong>Conheça os 24 classificados à segunda fase do reality</strong><span class="cp"><span><mark>Tutti Batista</mark>, de Osasco, está na lista. Foram quase 97 mil vídeos enviados.</span></span></span></a></li>
+<li class="r-c t-class"><a href="https://correiopaulista.com/osasquense-esta-na-semifinal-para-ser-o-novo-comentarista-do-programa-jogo-aberto-da-band/" target="_blank" rel="noopener"><span class="pp"><span class="jn"><b>Correio Paulista</b><i>27 de maio de 2021</i></span><strong>Osasquense está na semifinal para ser o novo comentarista do programa Jogo Aberto…</strong><span class="cp"><span>O osasquense é <mark>Tutti Batista</mark>, então com 20 anos.</span></span></span></a></li>
+<li class="r-d t-fat"><a href="https://correiopaulista.com/osasquense-tutti-batista-disputa-competicao-para-ser-o-novo-influenciador-digital-da-bridgestone/" target="_blank" rel="noopener"><span class="pp"><span class="jn"><b>Correio Paulista</b><i>16 de setembro de 2021</i></span><strong>Osasquense <mark>Tutti Batista</mark> disputa competição para ser o novo influenciador digital da Bridgestone</strong><span class="cp"><img src="img/r-best.webp" width="720" height="670" loading="lazy" alt="Tutti com a camiseta Best of the Net e o troféu na mão"><span>Era o Best of the Net, que eu venci no fim daquele ano.</span></span></span></a></li>
+<li class="r-e t-cond"><a href="https://www.lance.com.br/fora-de-campo/reality-show-jogo-aberto-escolhe-novo-comentarista-para-programa-divulga-finalistas.html" target="_blank" rel="noopener"><span class="pp"><span class="jn"><b>Lance!</b><i>junho de 2021</i></span><strong>Reality show do ‘Jogo Aberto’ escolhe nesta terça-feira o novo comentarista do programa…</strong><span class="cp"><span><mark>Tutti Batista</mark> entre os três finalistas.</span></span></span></a></li>
+<li class="r-f t-slab"><a href="https://www.mktesportivo.com/2021/09/patrocinadora-da-libertadores-bridgestone-lanca-desafio-para-escolher-influenciador/" target="_blank" rel="noopener"><span class="pp"><span class="jn"><b>MKT Esportivo</b><i>15 de setembro de 2021</i></span><strong>Patrocinadora da Libertadores, Bridgestone lança desafio para escolher influenciador</strong><span class="cp"><span><mark>@tuttibatista</mark> entre os oito escolhidos para o Best of the Net.</span></span></span></a></li>
+<li class="r-g t-class"><a href="https://exame.com/esporte/como-o-kwai-quer-ganhar-audiencia-na-copa-sem-transmitir-um-unico-jogo/" target="_blank" rel="noopener"><span class="pp"><span class="jn"><b>Exame</b><i>18 de maio de 2026</i></span><strong>Como o Kwai quer vencer a guerra da audiência na Copa do Mundo…</strong><span class="cp"><span><mark>Tutti Batista</mark> no grupo principal de criadores, direto dos Estados Unidos.</span></span></span></a></li>
+<li class="r-h t-slab"><a href="https://www.meioemensagem.com.br/midia/kwai-reune-creators-para-cobrir-copa-do-mundo" target="_blank" rel="noopener"><span class="pp"><span class="jn"><b>Meio &amp; Mensagem</b><i>18 de maio de 2026</i></span><strong>Kwai reúne creators para cobrir Copa do Mundo</strong><span class="cp"><span><mark>Tutti Batista</mark> é o primeiro nome citado no squad principal.</span></span></span></a></li>
+<li class="r-i t-cond"><a href="https://maquinadoesporte.com.br/midia/kwai-foca-em-conteudo-complementar-para-cobertura-da-copa-do-mundo-2026/" target="_blank" rel="noopener"><span class="pp"><span class="jn"><b>Máquina do Esporte</b><i>18 de maio de 2026</i></span><strong>Kwai foca em conteúdo complementar para cobertura da Copa do Mundo de 2026</strong><span class="cp"><span><mark>Tutti Batista</mark> na equipe que foi para os Estados Unidos.</span></span></span></a></li>
+<li class="r-j t-fat"><a href="https://mundodomarketing.com.br/kwai-leva-operacao-de-creators-para-nova-york-e-miami-durante-a-copa-do-mundo" target="_blank" rel="noopener"><span class="pp"><span class="jn"><b>Mundo do Marketing</b><i>1º de junho de 2026</i></span><strong>Kwai leva operação de creators para Nova York e Miami…</strong><span class="cp"><img src="img/r-copa.webp" width="720" height="475" loading="lazy" alt="Tutti com o microfone azul no meio da imprensa na Copa de 2026"><span><mark>Tutti Batista</mark> entre os criadores das ativações na Copa.</span></span></span></a></li>
+</ul></div></section>
+
+<style>
+.proj{background:var(--alto)}
+.proj h2{margin-bottom:clamp(36px,5vw,64px)}
+.proj .casos{gap:clamp(48px,5vw,72px) clamp(20px,2.4vw,32px)}
+.proj .casos>article>img{aspect-ratio:4/3}
+.marca{aspect-ratio:4/3;display:grid;place-items:center}
+.casos .marca img{width:auto;height:auto;aspect-ratio:auto;object-fit:contain}
+.casos .marca.t{background:radial-gradient(circle at 50% 45%,#1d713e,#0c3018 72%)}.casos .marca.t img{width:56%}
+.casos .marca.a{background:#050806}.casos .marca.a img{width:30%}
+.proj .lk{text-decoration:underline;margin-top:4px}
+</style>
+<section class="proj band" id="projetos"><div class="in">
+<h2>Outros projetos</h2>
+<div class="casos">
+<article><div class="marca t"><img src="img/tcv.webp" width="900" height="776" alt="Logo da Rede TCV"></div><h3>CEO da Rede TCV</h3><p>Uma das páginas mais conhecidas sobre o Palmeiras, no ar desde 2010. Notícia, vídeo e repórteres todo dia, para quase 50 mil seguidores no Instagram.</p><a class="lk" href="https://www.instagram.com/redetcv/" target="_blank" rel="noopener">Ver a @redetcv</a></article>
+<article><div class="marca a"><img src="img/asquadra.webp" width="374" height="458" alt="Símbolo dourado da ASQUADRA"></div><h3>CEO da ASQUADRA</h3><p>Agência de influência, performance e estratégia. Liga marcas a criadores que o público acompanha.</p><a class="lk" href="https://asquadra.com.br/" target="_blank" rel="noopener">Ver o site da ASQUADRA</a></article>
+<article><img src="img/e-palco.jpg" width="960" height="720" alt="Tutti de camiseta vermelha apresenta no palco, com a taça da Libertadores no telão"><h3>Mestre de cerimônias</h3><p>No palco do evento da final da Libertadores de 2022, em Guayaquil, no Equador.</p></article>
+<article><img src="img/e-papo.jpg" width="1200" height="900" alt="Tutti fala ao microfone num bate-papo com três convidados, em palco da Conmebol Libertadores"><h3>Palestrante</h3><p>Bate-papo com convidados no palco da Conmebol Libertadores, na mesma final.</p></article>
+</div></div></section>
+
+<style>
+.eot{background:#1a0c22;--sub:#cbb8d3;--ac:#f0a3cf}
+.eot .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:40px clamp(40px,8vw,128px);align-items:center}
+.eot img{width:100%}.eot figure{margin:0}.eot figcaption{font-size:15px;color:var(--sub);margin-top:12px}
+.eot h2{margin-bottom:20px}.eot p{font-size:20px}
+.eot dl{display:flex;flex-wrap:wrap;gap:24px clamp(36px,5vw,72px);margin:40px 0 0}.eot dl div{display:flex;flex-direction:column-reverse}
+.eot dd{margin:0;font-size:clamp(38px,4.6vw,60px);letter-spacing:-.045em;line-height:1.1}.eot dt a{color:var(--sub);text-underline-offset:4px}
+@media(max-width:800px){.eot .in{grid-template-columns:1fr}.eot figure{order:2}}
+</style>
+<section class="eot band" id="eotutti"><div class="in"><figure><img src="img/chevrolet.jpg" width="1200" height="1440" alt="Tutti de macacão vermelho da Chevrolet, sorrindo na pista, na frente de um Camaro de corrida"><figcaption>Dia de pista com a Chevrolet</figcaption></figure><div><h2>Fora de campo</h2><p>No @eotutti ficam a rotina, os amigos e tudo que não é futebol.</p><dl><div><dt><a href="https://www.instagram.com/eotutti/" target="_blank" rel="noopener">Instagram</a></dt><dd>49,5 mil</dd></div><div><dt><a href="https://www.tiktok.com/@eotutti" target="_blank" rel="noopener">TikTok</a></dt><dd>33,4 mil</dd></div></dl></div></div></section>
+
+<style>
+.liv{background:#1a0c22;--sub:#cbb8d3;--ac:#f0a3cf;--fio:rgba(240,163,207,.24)}
+.liv.band{padding-top:0}
+.liv .topo3{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px clamp(32px,6vw,96px);align-items:end;margin-bottom:clamp(32px,4vw,52px)}
+.liv h2{font-size:inherit;letter-spacing:-.03em;line-height:1}
+.liv h2 b{display:block;font-weight:500;font-size:clamp(112px,21vw,290px);line-height:.8;letter-spacing:-.065em;margin-left:-.04em;font-variant-numeric:tabular-nums}
+.liv .so{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.liv h2>span{display:block;font-size:clamp(28px,3.4vw,46px);margin-top:.55em}
+.liv .topo3 p{font-size:20px;max-width:34em}.liv .topo3 p+p{margin-top:16px}.liv .topo3 strong{color:var(--tx);font-weight:600}
+.liv .bt2{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;margin-top:26px;border-radius:99px;background:var(--ac);color:#1a0c22;font-weight:600;text-decoration:none;transition:background .2s}.liv .bt2:hover{background:var(--tx);color:#1a0c22}
+.liv .fts{display:grid;grid-template-columns:minmax(0,1.72fr) minmax(0,1fr);gap:clamp(14px,1.8vw,24px);align-items:stretch}
+.liv figure{margin:0;display:flex;flex-direction:column}.liv figure img{width:100%;flex:1;object-fit:cover;min-height:0}
+.liv .a img{aspect-ratio:16/9}.liv .b img{height:0;object-position:46% 50%}
+.liv figcaption{font-size:15px;color:var(--sub);margin-top:12px}
+.liv dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(24px,4vw,56px);margin:clamp(36px,4.5vw,56px) 0 0;padding-top:28px;border-top:1px solid var(--fio)}
+.liv dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end}.liv dt{color:var(--sub)}.liv dd{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.15;letter-spacing:-.04em}
+@media(max-width:800px){.liv .topo3,.liv .fts,.liv dl{grid-template-columns:1fr}.liv h2 b{font-size:46vw}.liv .b img{height:auto;aspect-ratio:16/10}.liv dl{gap:20px}}
+</style>
+<section class="liv band" id="lives"><div class="in">
+<div class="topo3"><h2><b aria-hidden="true" data-77>77</b><span><span class="so">77 </span>horas ao vivo</span></h2>
+<div><p>Foram 77 horas de live de GTA VI na Kick, em novembro de 2026. <strong>A maior live de GTA VI do Brasil.</strong></p><a class="bt2" href="https://kick.com/eotutti" target="_blank" rel="noopener">Assistir na Kick</a></div></div>
+<div class="fts"><figure class="a"><img src="img/live-77.jpg" width="1700" height="953" loading="lazy" alt="Tutti e três amigos no estúdio, com olheiras e canecas de café, na live de GTA VI"><figcaption>Eu e os amigos no meio da maratona</figcaption></figure>
+<figure class="b"><img src="img/live-fim.jpg" width="1100" height="571" loading="lazy" alt="Tutti com as mãos no rosto na frente do microfone, no fim das 77 horas de live"><figcaption>O fim das 77 horas</figcaption></figure></div>
+<dl><div><dt>no ar, na mesma live</dt><dd>3 dias e 5 horas</dd></div><div><dt>live toda semana</dt><dd>às 20h</dd></div><div><dt>seguidores na Kick</dt><dd>376</dd></div></dl>
+</div></section>
+
+<style>
+.pub{--c1:#bf9435;--c2:#2f8ac8;--trilha:rgba(244,239,227,.09);transition:background .4s}
+.pub[data-perfil=eotutti]{background:#1a0c22;--alto:#241130;--sub:#cbb8d3;--fio:rgba(240,163,207,.24);--ac:#f0a3cf;--c1:#d9609f;--c2:#6f86e0}
+.pub .topo2{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:28px 40px;margin-bottom:clamp(36px,4.5vw,56px)}
+.abas{display:inline-flex;padding:5px;border:1px solid var(--fio);border-radius:99px}
+.abas button{min-height:46px;padding:8px 24px;border:0;border-radius:99px;background:none;color:var(--sub);font:600 17px/1.2 inherit;font-family:inherit;cursor:pointer;transition:background .25s,color .25s}
+.abas button[aria-selected=true]{background:var(--ac);color:#0a1d14}.abas button:hover[aria-selected=false]{color:var(--tx)}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(24px,4vw,56px);margin:0 0 clamp(36px,4.5vw,56px)}
+.kpis div{display:flex;flex-direction:column-reverse;justify-content:flex-end}.kpis dd{margin:0;font-size:clamp(38px,5vw,66px);line-height:1.1;letter-spacing:-.045em}.kpis dt{color:var(--sub)}
+.paineis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,24px)}
+.painel{background:var(--alto);padding:clamp(22px,2.6vw,34px);transition:background .4s}
+.painel h3{font-size:21px;letter-spacing:-.02em;margin-bottom:24px;font-weight:600}
+.tst{font-size:13px;font-weight:500;letter-spacing:0;color:var(--ac);border:1px solid var(--fio);border-radius:99px;padding:2px 9px;margin-left:10px;vertical-align:3px;white-space:nowrap}
+.fnt{display:block;font-size:14px;font-weight:400;letter-spacing:0;color:var(--sub);margin-top:4px}
+.hb{display:grid;gap:16px}.hb li{display:grid;grid-template-columns:minmax(84px,auto) minmax(0,1fr) 82px;gap:14px;align-items:center;font-size:16px}.hb li>span:first-child{width:clamp(84px,9vw,124px)}
+.hb i{display:block;height:14px;border-radius:0 4px 4px 0;background:var(--c1);width:calc(var(--v)*1%);transition:width .7s cubic-bezier(.2,.7,.2,1),background .4s,filter .2s}.hb li:hover i{filter:brightness(1.2)}
+.hb b{white-space:nowrap;font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.cb{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:clamp(8px,1.4vw,18px);height:220px;border-bottom:1px solid var(--fio)}
+.cb li{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:8px;font-weight:600;font-size:16px}
+.cb i{display:block;width:min(100%,44px);border-radius:4px 4px 0 0;background:var(--c1);height:calc(var(--v)*1.75px);transition:height .7s cubic-bezier(.2,.7,.2,1),background .4s,filter .2s}.cb li:hover i{filter:brightness(1.2)}
+.cx{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:clamp(8px,1.4vw,18px);text-align:center;color:var(--sub);font-size:15px;margin-top:10px}
+.gb{display:flex;gap:2px;height:40px}.gb i{display:block;background:var(--c1);border-radius:4px 0 0 4px;width:calc(var(--v)*1%);transition:width .7s cubic-bezier(.2,.7,.2,1),background .4s}.gb i+i{background:var(--c2);border-radius:0 4px 4px 0;flex:1}
+.gl{display:flex;justify-content:space-between;gap:24px;margin-top:20px}.gl li{display:grid;grid-template-columns:auto auto;column-gap:10px;align-items:center;color:var(--sub);font-size:16px}
+.gl b{grid-column:2;font-size:clamp(30px,3.4vw,44px);letter-spacing:-.04em;line-height:1.1;font-weight:500;color:var(--tx)}.gl span{grid-column:2}.gl s{grid-row:1/3;align-self:stretch;width:5px;border-radius:3px;background:var(--c1)}.gl li+li s{background:var(--c2)}
+.nota{font-size:15px;color:var(--sub);margin-top:22px;max-width:none}
+@media(max-width:800px){.paineis,.kpis{grid-template-columns:1fr}.kpis{gap:22px}.abas{width:100%}.abas button{flex:1;padding-inline:8px;font-size:16px}.hb li{grid-template-columns:84px minmax(0,1fr) 80px}}
+</style>
+<section class="pub band" id="publico" data-perfil="tuttibatista"><div class="in">
+<div class="topo2"><h2>Meu público</h2><div class="abas" role="tablist" aria-label="Escolha o perfil"><button type="button" role="tab" id="aba-t" aria-controls="dados" aria-selected="true" data-p="tuttibatista">@tuttibatista</button><button type="button" role="tab" id="aba-e" aria-controls="dados" aria-selected="false" tabindex="-1" data-p="eotutti">@eotutti</button></div></div>
+<div id="dados" role="tabpanel" aria-labelledby="aba-t"></div>
+</div></section>
+
+<style>
+.cont{background:var(--alto);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,46%)}
+.cont .t{display:grid;gap:24px;align-content:center;justify-items:start;padding:72px max(5vw,20px);padding-left:max(5vw,20px,calc((100vw - 1240px)/2 + 5vw))}
+.cont .t p{font-size:20px;max-width:38ch}
+.cont .f img{width:100%;height:100%;max-height:920px;object-fit:cover;object-position:50% 40%}
+@media(max-width:800px){.cont{grid-template-columns:1fr}.cont .f{order:-1}.cont .t{padding-block:48px 72px}}
+footer .in{display:flex;flex-wrap:wrap;align-items:center;gap:12px 32px;padding-block:32px;font-size:16px;color:var(--sub)}
+footer img{height:34px;width:auto}footer nav{display:flex;flex-wrap:wrap;gap:0 26px;margin-left:auto}footer nav a{padding:10px 0;text-decoration:none}footer nav a:hover{color:var(--tx)}
+@media(max-width:800px){footer nav{margin-left:0}}
+</style>
+<section class="cont" id="contato">
+<div class="t"><h2>Vamos trabalhar juntos</h2><p>Campanha, cobertura, apresentação e evento. Me escreve e conta a ideia, meu Trutz!</p>
+<div class="acoes"><a class="bt" href="mailto:parcerias@tuttibatista.com">parcerias@tuttibatista.com</a><a class="lk" href="https://ig.me/m/tuttibatista">Chamar no Instagram</a></div></div>
+<div class="f"><img src="img/contato.jpg" width="1300" height="1733" alt="Selfie do Tutti sorrindo na arquibancada, com a credencial da Copa de 2026 no pescoço"></div>
+</section>
+</main>
+<footer><div class="in"><img src="img/logo.png" width="1200" height="470" alt="Tutti Batista"><span>Números de dezembro de 2026</span>
+<nav aria-label="Redes no rodapé"><a href="https://www.youtube.com/channel/UCdKZwnMwSWZueC4mvR4-KTw">YouTube</a><a href="https://www.instagram.com/tuttibatista/">Instagram</a><a href="https://www.tiktok.com/@tuttibatista">TikTok</a><a href="https://www.instagram.com/eotutti/">@eotutti</a></nav></div></footer>
+<script>
+{
+document.querySelectorAll('.vd').forEach(d=>{const v=d.firstElementChild;d.lastElementChild.onclick=()=>{document.querySelectorAll('video').forEach(o=>o!==v&&o.pause());d.classList.add('on');v.controls=true;v.play().catch(()=>{});v.focus()};v.onended=()=>{d.classList.remove('on');v.controls=false;v.load()}});
+const o=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vai');o.unobserve(e.target)}}),{threshold:.35});document.querySelectorAll('.pend,.faixa img,.carimbo').forEach(p=>{o.observe(p);p.addEventListener('animationend',()=>p.classList.remove('vai'));p.parentNode.addEventListener('pointerenter',()=>p.classList.add('vai'))});
+// NÚMEROS DO PÚBLICO: trocar aqui. "teste" lista os blocos que ainda são exemplo.
+const PUB={
+tuttibatista:{teste:[],total:'1,1 milhão',views:'6 milhões',eng:'7,3%',
+fonte:{views:'Instagram, YouTube e TikTok, 30 dias',eng:'Instagram e TikTok, 30 dias',genero:'YouTube',idade:'YouTube',local:'YouTube'},
+redes:[['TikTok',450],['Kwai',302.9],['YouTube',223],['Instagram',136]],
+idade:[['13-17',22],['18-24',8],['25-34',26],['35-44',26],['45+',18]],genero:[55,45],
+local:[['Brasil',97.3],['Portugal',1.5],['Angola',0.3],['Moçambique',0.1],['EUA',0.1]]},
+eotutti:{teste:[],total:'82,9 mil',views:'2,3 milhões',eng:'3,7%',
+fonte:{eng:'Reels do Instagram, 30 dias',genero:'Instagram',idade:'Instagram',local:'Instagram'},
+redes:[['Instagram',49.5],['TikTok',33.4]],
+idade:[['13-17',16.2],['18-24',34],['25-34',29],['35-44',12.6],['45+',8.2]],genero:[73.7,26.3],
+local:[['Brasil',86.9],['Índia',4.1],['EUA',3.8],['Portugal',0.8],['Marrocos',0.4]]}};
+const pub=document.getElementById('publico'),dados=document.getElementById('dados'),br=n=>String(n).replace('.',',');
+const mostra=k=>{const d=PUB[k],t=x=>d.teste.includes(x)?'<span class="tst">teste</span>':d.fonte?.[x]?`<small class="fnt">${d.fonte[x]}</small>`:'',mx=Math.max(...d.redes.map(x=>x[1])),ml=Math.max(...d.local.map(x=>x[1])),mi=Math.max(...d.idade.map(x=>x[1]));pub.dataset.perfil=k;
+dados.innerHTML=`<dl class="kpis"><div><dt>seguidores somando as redes</dt><dd>${d.total}</dd></div><div><dt>${k==='tuttibatista'?'visualizações':'visualizações por mês'}${t('views')}</dt><dd>${d.views}</dd></div><div><dt>taxa de engajamento${t('eng')}</dt><dd>${d.eng}</dd></div></dl>
+<div class="paineis"><div class="painel"><h3>Seguidores por rede</h3><ul class="hb">${d.redes.map(([n,v])=>`<li><span>${n}</span><i style="--v:0" data-v="${v/mx*100}"></i><b>${br(v)} mil</b></li>`).join('')}</ul></div>
+<div class="painel"><h3>Homens e mulheres${t('genero')}</h3><div class="gb" aria-hidden="true"><i style="--v:50" data-v="${d.genero[0]}"></i><i></i></div><ul class="gl"><li><s></s><b>${br(d.genero[0])}%</b><span>homens</span></li><li><s></s><b>${br(d.genero[1])}%</b><span>mulheres</span></li></ul></div>
+<div class="painel"><h3>Idade${t('idade')}</h3><ul class="cb">${d.idade.map(([n,v])=>`<li aria-label="${n} anos: ${br(v)}%">${br(v)}%<i style="--v:0" data-v="${v/mi*100}"></i></li>`).join('')}</ul><div class="cx" aria-hidden="true">${d.idade.map(x=>`<span>${x[0]}</span>`).join('')}</div></div>
+<div class="painel"><h3>Onde estão${t('local')}</h3><ul class="hb">${d.local.map(([n,v])=>`<li><span>${n}</span><i style="--v:0" data-v="${v/ml*100}"></i><b>${br(v)}%</b></li>`).join('')}</ul></div></div>
+${d.teste.length?'<p class="nota">O que está marcado com “teste” é exemplo, ainda não é o número real.</p>':''}`;
+if(pub.dataset.viu)cresce()};
+const cresce=()=>requestAnimationFrame(()=>requestAnimationFrame(()=>dados.querySelectorAll('[data-v]').forEach(i=>i.style.setProperty('--v',i.dataset.v))));
+const abas=[...pub.querySelectorAll('[role=tab]')],abre=b=>{abas.forEach(x=>{const y=x===b;x.setAttribute('aria-selected',y);x.tabIndex=y?0:-1});dados.setAttribute('aria-labelledby',b.id);mostra(b.dataset.p)};
+abas.forEach((b,i)=>{b.onclick=()=>abre(b);b.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=abas[1-i];abre(n);n.focus()}}});
+mostra('tuttibatista');new IntersectionObserver((l,ob)=>{if(l[0].isIntersecting){pub.dataset.viu=1;cresce();ob.disconnect()}},{threshold:.15}).observe(dados);
+const h77=document.querySelector('[data-77]');if(!matchMedia('(prefers-reduced-motion:reduce)').matches)new IntersectionObserver((l,ob)=>{if(!l[0].isIntersecting)return;ob.disconnect();const t0=performance.now(),d=1600,f=t=>{const p=Math.min(1,(t-t0)/d);h77.textContent=Math.round(77*(1-Math.pow(1-p,3)));p<1&&requestAnimationFrame(f)};requestAnimationFrame(f)},{threshold:.4}).observe(h77);
+const dip=document.querySelector('.dip');document.querySelectorAll('[data-dip]').forEach(b=>b.addEventListener('click',()=>dip.showModal()));dip.addEventListener('click',e=>{if(e.target===dip)dip.close()});
+const f=document.getElementById('fita'),anda=n=>f.scrollBy({left:n*(f.firstElementChild.offsetWidth+14),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+document.getElementById('ant').onclick=()=>anda(-1);document.getElementById('prox').onclick=()=>anda(1);
+f.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();anda(e.key==='ArrowRight'?1:-1)}});
+}
+</script>
+</body>
+</html>
